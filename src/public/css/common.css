@@ -1,0 +1,80 @@
+/* ====== ヘッダー全体 ====== */
+
+.header {
+  width: 100%;
+  background-color: #000;
+}
+
+.header__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+
+.header__logo {
+  display: block;
+}
+
+.header__logo-image {
+  display: block;
+  height: 40px;
+}
+
+/* ====== 検索ボックス（ログイン時のみ） ====== */
+
+.header__search {
+  flex: 1;
+}
+
+.header__search-input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+  font-size: 14px;
+}
+
+/* ====== 右側メニュー ====== */
+
+.header-nav {
+  /* 右側に固定される */
+}
+
+.header-nav__list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.header-nav__form {
+  margin: 0;
+}
+
+.header-nav__button {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 4px;
+  border: 1px solid #fff;
+  background-color: #000;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.header-nav__button--primary {
+  background-color: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+.header-nav__button:hover {
+  opacity: 0.8;
+}
